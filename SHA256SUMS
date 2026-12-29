@@ -1,0 +1,10 @@
+b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e  whisper-large-v3-turbo-int8--config.json
+7482f978f9493b93b3d0bf68a148a1a62ca02547e8ee981358ff8ef2de8a9418  whisper-large-v3-turbo-int8--model.bin
+7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711  whisper-large-v3-turbo-int8--preprocessor_config.json
+297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd  whisper-large-v3-turbo-int8--tokenizer.json
+c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1  whisper-large-v3-turbo-int8--vocabulary.json
+b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828  whisper-small-int8--config.json
+ca732cb1379efc49417d028465f543d83a39de2c61f3027678de103dc404ce73  whisper-small-int8--model.bin
+9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666  whisper-small-int8--preprocessor_config.json
+27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566  whisper-small-int8--tokenizer.json
+5ad28279db5e546349708b9a74736e2c018737ac5a600f1048f1f26c99b85b47  whisper-small-int8--vocabulary.json
